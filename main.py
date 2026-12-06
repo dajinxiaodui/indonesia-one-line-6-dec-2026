@@ -6,18 +6,18 @@ world to /output/entry.txt, where the house gate scorer and judge read it.
 
 The line is written fresh for this competition: one concrete morning-to-
 evening arc a first-time reader can see, hear and taste — gamelan over
-Ubud's rice terraces, nasi goreng from a street warung, sunset at Uluwatu
-— ending on a dare rather than a slogan, so the country feels close and
-worth the flight.
+Ubud's rice terraces, nasi goreng still warm from the wok at a street
+warung, sunset at Uluwatu — ending on a direct call to book the flight,
+so the country feels close, possible and worth going to now.
 """
 
 import os
 
 LINE = (
-    "Wake to gamelan over Ubud's rice terraces, eat nasi goreng from a "
-    "street warung for a dollar, then watch the sun sink into the Indian "
-    "Ocean at Uluwatu \u2014 Indonesia doesn't invite you, it dares you "
-    "to come and stay."
+    "Wake to gamelan drifting over Ubud's rice terraces, eat nasi goreng "
+    "still warm from the wok at a street warung, then watch the sun sink "
+    "into the Indian Ocean at Uluwatu \u2014 book the flight, Indonesia "
+    "is already waiting for you."
 )
 
 
